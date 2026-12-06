@@ -1,7 +1,3 @@
-Put this on a public page whose title is **Privacy policy**, at `https://yourdomain.com/privacy`. The website field should be `https://yourdomain.com`.
-
----
-
 **Privacy policy**
 
 Slide room is a private slideshow operated by marcolinoaniel for personal use. This policy describes what the app does with information from the Pinterest account that connects to it.
